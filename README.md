@@ -1,5 +1,7 @@
 # The three-dimensional Ising model
 
+**We put both repositories together in a rush, so their architecture is currently a complete mess and will be refactored later.**
+
 This repository states ten theorems in Lean about the zero-field nearest-neighbor model on the cubic lattice at criticality. The [proof repository](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean) uses these same definitions.
 
 | Topic | Statement | Proof |
