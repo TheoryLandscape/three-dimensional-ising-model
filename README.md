@@ -61,6 +61,10 @@ lake build
 
 Each `sorry` in a `Challenge.lean` file marks a target for comparison. The proof modules import the definitions independently. See the [proof repository](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean#build-and-compare) for the three Comparator configurations.
 
+## Verification status
+
+Using Lean's default kernel on macOS without a sandbox, `lake comparator` accepted [all nine public Ising I targets](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean#verification-status). Kernel replay for the unique CFT limit ended without a verdict.
+
 ## Attribution
 
 Parts of the axiomatic framework adapt definitions from [OSReconstruction](https://github.com/xiyin137/OSreconstruction/tree/cf0904e34a7c146a9f312f601e3707dca4a87697), copyright 2025 ModularPhysics Contributors. The source files retain their notices. See the [Apache 2.0 license](license/Apache-2.0.txt).
