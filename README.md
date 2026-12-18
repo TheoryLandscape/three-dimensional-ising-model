@@ -67,4 +67,4 @@ Using Lean's default kernel on macOS without a sandbox, `lake comparator` accept
 
 ## Attribution
 
-Parts of the axiomatic framework adapt definitions from [OSReconstruction](https://github.com/xiyin137/OSreconstruction/tree/cf0904e34a7c146a9f312f601e3707dca4a87697), copyright 2025 ModularPhysics Contributors. The source files retain their notices. See the [Apache 2.0 license](license/Apache-2.0.txt).
+Parts of the axiomatic framework adapt definitions from [OSReconstruction](https://github.com/xiyin137/OSreconstruction/tree/cf0904e34a7c146a9f312f601e3707dca4a87697), copyright 2025 ModularPhysics Contributors. The source files retain their notices.
