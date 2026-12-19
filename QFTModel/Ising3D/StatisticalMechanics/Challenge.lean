@@ -1,14 +1,30 @@
 module
 
 public import QFTModel.Ising3D.StatisticalMechanics.Definition.Bubble
+public import QFTModel.Ising3D.StatisticalMechanics.Definition.Gibbs
 
-/-! The three critical lattice estimates of the first Ising paper. -/
+/-! The critical state, its magnetization field and its lattice correlation functions. -/
 
 @[expose] public section
 namespace QFTModel.Ising3D.StatisticalMechanics
 
-open Filter
-open scoped Topology
+open Filter MeasureTheory
+open scoped BigOperators Topology
+
+/-! ## Critical state -/
+
+/-- Exactly one spin law has the prescribed free-box cylinder limits at criticality.
+The boundary condition is fixed here and the lattice spacing does not vary. -/
+theorem exists_unique_critical_free_state :
+    ∃! ν : ProbabilityMeasure SpinConfiguration, IsFreeBoundaryState criticalBeta ν := by
+  sorry
+
+/-- The critical free state is translation invariant and is the unique Gibbs
+state among all laws on the infinite lattice. -/
+theorem exists_unique_critical_gibbs_state :
+    ∃ ν : CriticalState, IsTranslationInvariant ν.val ∧
+      ∀ μ : ProbabilityMeasure SpinConfiguration, IsGibbsState criticalBeta μ ↔ μ = ν.val := by
+  sorry
 
 /-- SM1. The same positive constants bound the bubble at every integer
 radius at least one. -/
